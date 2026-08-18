@@ -1,0 +1,103 @@
+body {
+    background-color: pink;
+    text-align: center;
+}
+h1 {
+    color: blue;
+    font-size: 70px;
+}
+img {
+    width:300 px;
+    border-radius: 20px;
+}
+.tarjeta {
+    color: red;
+    width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(53, 139, 0);
+}
+
+nav {
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight:bold;
+    margin: 0 15px;
+}
+nav a:hover {
+    color: rgb(0, 179, 255);
+}
+
+
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 80%;
+    }
+    h1 {
+        font-size: 35px;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+img {
+    transition: transform 0.3s;
+
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+input, textarea {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+button {
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#mensajeExito {
+    font-weight: bold;
+    margin-top: 15px;
+}
+@media (max-width: 600px) {
+    .tarjeta {
+        width: 90%;
+        padding: 20px;
+    }
+    
+}
